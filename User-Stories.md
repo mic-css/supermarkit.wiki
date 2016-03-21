@@ -1,6 +1,8 @@
 ###1
 As a User
+
 In order to keep my notes private
+
 I want to be able to authenticate myself
 
 ---
