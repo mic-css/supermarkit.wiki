@@ -81,3 +81,10 @@ As a User
 In order to work with others
 I want to be able to collaborate in real-time on a note
 ```
+
+### 13 Shiny
+```
+As a User
+Because I like nice things
+I want it to look sick
+```
