@@ -1,24 +1,28 @@
-#1
+###1
 As a User
 In order to keep my notes private
 I want to be able to authenticate myself
+
 ---
-#2
+###2
 As a User
 In order to take notes on the fly
 I want to be able to write notes online
+
 ---
-#3
+###3
 As a User
 In order to have a good writing experience
 I want to be able to write in Markdown
+
 ---
-#4
+###4
 As a User
 In order to find notes I have created
 I want to be able to browse my notes
+
 ---
-#5
+###5
 As a User
 In order to not lose any changes
 I want them to autosave periodically
