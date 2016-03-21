@@ -21,4 +21,4 @@
     http://expressjs.com/en/starter/hello-world.html
 
 ## Node
-* [Nodeschool](http://nodeschool.io/)
+* [Nodeschool](https://github.com/workshopper/learnyounode)
