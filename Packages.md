@@ -3,6 +3,11 @@ A full-featured markdown parser and compiler, written in JavaScript. Built for s
 
 https://github.com/chjj/marked
 
+### showdown
+A possible marked alternative (used in the tutorial from scotch)
+
+https://github.com/showdownjs/showdown
+
 ### highlight.js
 Syntax highlighting for the Web
 
