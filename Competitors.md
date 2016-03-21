@@ -15,5 +15,4 @@
 ## Markdown Writers
 * iA Writer
 * Day One
-
-+ any text editor.. (Atom, Notepad++, Sublime, Vim, etc.)
+* any text editor.. (Atom, Notepad++, Sublime, Vim, etc.)
