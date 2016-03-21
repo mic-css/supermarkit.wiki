@@ -13,6 +13,11 @@
 * [Markable] (https://markable.in/)
 * any text editor.. (Atom, Notepad++, Sublime, Vim, etc.)
 
+## Online File Editing
+* Google Docs / Google Drive
+* Microsoft Office 365
+* Dropbox (to some extent...)
+
 ## Writing Apps with Markdown
 * [iA Writer](https://ia.net/writer/mac/)
 * [Day One] (http://dayoneapp.com/)
