@@ -1,8 +1,8 @@
 # Tutorials
 
 ## Markdown
-* http://www.markdowntutorial.com/
-* https://scotch.io/tutorials/building-a-real-time-markdown-viewer
+* [Markdown Tutorial](http://www.markdowntutorial.com/)
+* [Real Time Markdown Editor in Node.js](https://scotch.io/tutorials/building-a-real-time-markdown-viewer)
 
 ## MEAN
 * [Thinkster](https://thinkster.io/mean-stack-tutorial) <-- Recommended
