@@ -33,3 +33,10 @@ http://www.nodebeginner.org/
 * http://mherman.org/blog/2015/09/10/testing-node-js-with-mocha-and-chai/#.VvAoHhKLSAw
 * https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-setting-up-unit-testing-with-mocha-and-chai
 * https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-unit-testing-with-mocha-and-chai
+
+---
+
+# Style Guides
+
+* [AirBnB JavaScript styleguide](https://github.com/airbnb/javascript)
+* [John Papa AngularJS styleguide](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)
