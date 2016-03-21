@@ -1,11 +1,11 @@
 ## Super note-taking
-* Evernote
-* OneNote
-* Quiver
+* [Evernote](https://evernote.com/)
+* [OneNote](https://www.onenote.com/)
+* [Quiver](http://happenapps.com/#quiver)
 
 ## Simple note-taking
 * iOS notes
-* Simplenote
+* [Simplenote](http://simplenote.com/)
 
 ## Markdown Editors
 * [Dillinger](http://dillinger.io/) <-- Open Source
