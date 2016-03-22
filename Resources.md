@@ -19,6 +19,7 @@
 
 * Express Tutorial:
     http://expressjs.com/en/starter/hello-world.html
+    http://stackoverflow.com/questions/19696240/proper-way-to-return-json-using-node-or-express
 
 ## Node
 
