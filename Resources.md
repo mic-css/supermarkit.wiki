@@ -21,6 +21,8 @@
     http://expressjs.com/en/starter/hello-world.html
 * Stack Overflow, Rendering JSON route:
     http://stackoverflow.com/questions/19696240/proper-way-to-return-json-using-node-or-express
+* Express Testing with Jasmine:
+    https://blog.drewolson.org/testing-express-with-jasmine/
 
 ## Node
 
