@@ -4,3 +4,6 @@
 * Note Bucket
 * UpNote
 * NoteDown
+* Micpad
+* Notebank
+* Notemon
