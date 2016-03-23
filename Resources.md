@@ -7,6 +7,7 @@
 ## MEAN
 * [Thinkster](https://thinkster.io/mean-stack-tutorial) <-- Recommended
 * [Codeschool](https://www.codeschool.com/mean)
+* [User Registration Blog] (http://jasonwatmore.com/post/2015/12/09/MEAN-Stack-User-Registration-and-Login-Example.aspx)
 
 ## MongoDB
 
