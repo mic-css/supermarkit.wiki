@@ -15,6 +15,8 @@
     https://docs.mongodb.org/manual/
 * UI for MongoDB:
     https://robomongo.org/
+* Modelling with Mongoose/Node:
+    https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications
 
 ## Express
 
