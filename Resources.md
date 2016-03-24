@@ -29,6 +29,8 @@
 
 ## Node
 
+* [Crudding in Node](http://scottksmith.com/blog/2014/05/05/beer-locker-building-a-restful-api-with-node-crud/)
+
 * [Nodeschool](https://github.com/workshopper/learnyounode)
 
 * Node Tutorial/Guidebooks:
@@ -41,6 +43,10 @@ http://www.nodebeginner.org/
 * https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-setting-up-unit-testing-with-mocha-and-chai
 * https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-unit-testing-with-mocha-and-chai
 
+## Unit Testing (Jasmine/Frisby)
+
+* https://ptmccarthy.github.io/2014/06/28/rest-testing-with-frisby/
+* http://frisbyjs.com/docs/api/
 ---
 
 # Style Guides
