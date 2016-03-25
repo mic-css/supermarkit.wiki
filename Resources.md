@@ -26,9 +26,13 @@
     http://stackoverflow.com/questions/19696240/proper-way-to-return-json-using-node-or-express
 * Express Testing with Jasmine:
     https://blog.drewolson.org/testing-express-with-jasmine/
+* Express Github Examples Repo
+    https://github.com/expressjs/express/tree/master/examples
 
 ## Node
 
+* MVC with note and express
+    http://timstermatic.github.io/blog/2013/08/17/a-simple-mvc-framework-with-node-and-express/
 * [Crudding in Node](http://scottksmith.com/blog/2014/05/05/beer-locker-building-a-restful-api-with-node-crud/)
 
 * [Nodeschool](https://github.com/workshopper/learnyounode)
@@ -37,7 +41,8 @@
 http://www.nodebeginner.org/
 
 ## Unit Testing (Mocha/Chai)
-
+* https://github.com/mjhea0/node-mocha-chai-tutorial
+* http://mherman.org/blog/2015/09/10/testing-node-js-with-mocha-and-chai/#.VvVEnRKLQb0
 * http://callmenick.com/post/basic-front-end-testing-with-mocha-chai
 * http://mherman.org/blog/2015/09/10/testing-node-js-with-mocha-and-chai/#.VvAoHhKLSAw
 * https://egghead.io/lessons/javascript-how-to-write-a-javascript-library-setting-up-unit-testing-with-mocha-and-chai
