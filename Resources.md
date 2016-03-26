@@ -56,8 +56,8 @@ http://www.nodebeginner.org/
 
 ## Testing with Karma and Protractor
 
-*http://mherman.org/blog/2015/04/09/testing-angularjs-with-protractor-and-karma-part-1/#.VvVQxRKLSCT
-*http://mherman.org/blog/2015/04/26/testing-angularjs-with-protractor-and-karma-part-2/#.VvakKRKLSCQ
+* http://mherman.org/blog/2015/04/09/testing-angularjs-with-protractor-and-karma-part-1/#.VvVQxRKLSCT
+* http://mherman.org/blog/2015/04/26/testing-angularjs-with-protractor-and-karma-part-2/#.VvakKRKLSCQ
 
 # Style Guides
 
