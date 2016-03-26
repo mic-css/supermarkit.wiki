@@ -54,6 +54,11 @@ http://www.nodebeginner.org/
 * https://ptmccarthy.github.io/2014/06/28/rest-testing-with-frisby/
 * http://frisbyjs.com/docs/api/
 
+## Testing with Karma and Protractor
+
+*http://mherman.org/blog/2015/04/09/testing-angularjs-with-protractor-and-karma-part-1/#.VvVQxRKLSCT
+*http://mherman.org/blog/2015/04/26/testing-angularjs-with-protractor-and-karma-part-2/#.VvakKRKLSCQ
+
 # Style Guides
 
 * [AirBnB JavaScript styleguide](https://github.com/airbnb/javascript)
