@@ -17,6 +17,7 @@
     https://robomongo.org/
 * Modelling with Mongoose/Node:
     https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications
+* [Testing Mongo Models](https://www.terlici.com/2014/09/15/node-testing.html)
 
 ## Express
 
