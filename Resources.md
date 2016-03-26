@@ -53,7 +53,6 @@ http://www.nodebeginner.org/
 
 * https://ptmccarthy.github.io/2014/06/28/rest-testing-with-frisby/
 * http://frisbyjs.com/docs/api/
----
 
 # Style Guides
 
