@@ -18,6 +18,7 @@
 * Modelling with Mongoose/Node:
     https://scotch.io/tutorials/using-mongoosejs-in-node-js-and-mongodb-applications
 * [Testing Mongo Models](https://www.terlici.com/2014/09/15/node-testing.html)
+* [Youtube Vid, Modelling with Mongoose](https://www.youtube.com/watch?v=5e1NEdfs4is)
 
 ## Express
 
