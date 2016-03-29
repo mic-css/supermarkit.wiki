@@ -46,6 +46,8 @@ http://www.nodebeginner.org/
     http://mherman.org/blog/2015/01/31/local-authentication-with-passport-and-express-4/#.VvkTwhIrIb0
 * Oauth Authentication with Express
     http://mherman.org/blog/2015/09/26/social-authentication-in-node-dot-js-with-passport/#.VvkhLhIrIb2
+*User Authentication with Passport and Express
+    http://mherman.org/blog/2015/01/31/local-authentication-with-passport-and-express-4/#.Vvpx8hIrIb0
 
 ## Unit Testing (Mocha/Chai)
 * https://github.com/mjhea0/node-mocha-chai-tutorial
